@@ -1,0 +1,14 @@
+* {
+	margin-inline-start: 2%;
+	margin-inline-end: 2%;
+	margin-bottom: 1%;
+}
+.productImage {
+	border-radius: 5%;
+}
+.product {
+	display: inline-block;
+}
+.productCenter {
+	text-align: center;
+}
